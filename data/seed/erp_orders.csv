@@ -1,0 +1,71 @@
+order_id,customer_name,customer_email,customer_tier,carrier_code,service_level,origin_hub,dest_hub,order_date,promised_date,order_value,currency,contracted_rate,weight_kg,erp_status
+ORD-2026-1001,Meridian MedTech,logistics@meridianmed-example.com,Enterprise,RegionalLine,2Day-Priority,Dallas-DFW,Newark-EWR,12/08/2026,2026-12-10T16:00:00Z,9800.00,USD,420.00,304.8,Delivered
+ORD-2026-1002,Apex Industrial Supply,ap@apexindustrial-example.com,Enterprise,Regional Line,NextDay-Air,Atlanta-ATL,Seattle-SEA,11-Dec-2026,"Dec 13, 2026",7600.00,USD,365.00,37.1,Delivered
+ORD-2026-1003,Helios BioLabs,supplychain@heliosbio-example.com,Enterprise,FDX,2Day-Priority,LosAngeles-LAX,Columbus-CMH,2026-12-13T10:00:00Z,2026/12/15,"$6,400.00",USD,310.00,83.4,Delivered
+ORD-2026-1004,Vanguard Robotics,ops@vanguardrobotics-example.com,Enterprise,RegionalLine,NextDay-Air,Newark-EWR,Miami-MIA,"Dec 16, 2026",2026-12-18,5200.00,USD,285.00,354.7,Delivered
+ORD-2026-1005,Northstar Electronics,freight@northstarelec-example.com,Enterprise,ups,2Day-Priority,Seattle-SEA,Chicago-ORD,2026/12/18,12/20/2026,4800.00,USD,260.00,356.3,Delivered
+ORD-2026-1006,Meridian MedTech,logistics@meridianmed-example.com,Enterprise,RGL,NextDay-Air,Columbus-CMH,Dallas-DFW,2026-12-20,22-Dec-2026,"$4,100.00",USD,240.00,196.9,Delivered
+ORD-2026-1007,Summit Precision Tools,receiving@summittools-example.com,Standard,RegionalLine,Freight-5Day,Miami-MIA,Atlanta-ATL,12/10/2026,2026-12-14T11:00:00Z,2400.00,USD,185.00,383.7,Delivered
+ORD-2026-1008,Harborview Packaging,shipping@harborviewpack-example.com,Standard,Regional Line,Ground-3Day,Chicago-ORD,LosAngeles-LAX,12-Dec-2026,"Dec 16, 2026",2100.00,USD,165.00,61.1,Delivered
+ORD-2026-1009,Cascade Outdoor Gear,orders@cascadegear-example.com,Standard,FDX,Freight-5Day,Dallas-DFW,Newark-EWR,2026-12-15T13:00:00Z,2026/12/18,"$1,950.00",USD,155.00,229.5,Delivered
+ORD-2026-1010,Crestline Automotive,dock@crestlineauto-example.com,Standard,UPS Supply Chain,Ground-3Day,Atlanta-ATL,Seattle-SEA,"Dec 14, 2026",2026-12-18,2800.00,USD,210.00,49.5,Delivered
+ORD-2026-1011,BluePeak Foods,warehouse@bluepeakfoods-example.com,Standard,DHL Express,Freight-5Day,LosAngeles-LAX,Columbus-CMH,2026/12/17,12/20/2026,2200.00,USD,190.00,91.6,Delivered
+ORD-2026-1012,Redwood Office Systems,logistics@redwoodoffice-example.com,Standard,RGL,Ground-3Day,Newark-EWR,Miami-MIA,2026-12-19,22-Dec-2026,"$1,800.00",USD,145.00,19.9,Delivered
+ORD-2026-1013,Beacon Lighting Corp,ops@beaconlighting-example.com,Standard,FedEx,Freight-5Day,Seattle-SEA,Chicago-ORD,12/21/2026,2026-12-24T13:00:00Z,2050.00,USD,170.00,101.0,Delivered
+ORD-2026-1014,Meridian MedTech,logistics@meridianmed-example.com,Enterprise,Regional Line,NextDay-Air,Columbus-CMH,Dallas-DFW,22-Dec-2026,"Dec 25, 2026",5400.00,USD,295.00,271.1,Active
+ORD-2026-1015,Apex Industrial Supply,ap@apexindustrial-example.com,Enterprise,RGL,2Day-Priority,Miami-MIA,Atlanta-ATL,2026-12-23T14:00:00Z,2026/12/26,"$3,900.00",USD,230.00,118.4,Active
+ORD-2026-1016,Harborview Packaging,shipping@harborviewpack-example.com,Standard,UPS Supply Chain,Ground-3Day,Chicago-ORD,LosAngeles-LAX,"Dec 25, 2026",2026-12-31,2600.00,USD,195.00,250.1,Active
+ORD-2026-1017,Crestline Automotive,dock@crestlineauto-example.com,Standard,DHL Express,Freight-5Day,Dallas-DFW,Newark-EWR,2026/12/26,01/01/2027,3100.00,USD,245.00,363.6,Active
+ORD-2026-1018,Meridian MedTech,logistics@meridianmed-example.com,Enterprise,FDX,NextDay-Air,Atlanta-ATL,Seattle-SEA,2026-12-21,25-Dec-2026,"$8,200.00",USD,410.00,253.8,Delivered
+ORD-2026-1019,Helios BioLabs,supplychain@heliosbio-example.com,Enterprise,FedEx,2Day-Priority,LosAngeles-LAX,Columbus-CMH,12/11/2026,2026-12-15T12:00:00Z,6100.00,USD,340.00,305.9,Delivered
+ORD-2026-1020,Northstar Electronics,freight@northstarelec-example.com,Enterprise,DHL,NextDay-Air,Newark-EWR,Miami-MIA,20-Dec-2026,"Dec 24, 2026",5300.00,USD,390.00,351.0,Delivered
+ORD-2026-1021,Apex Industrial Supply,ap@apexindustrial-example.com,Enterprise,UPS,2Day-Priority,Seattle-SEA,Chicago-ORD,2026-12-11T15:00:00Z,2026/12/15,"$4,900.00",USD,295.00,133.5,Delivered
+ORD-2026-1022,Vanguard Robotics,ops@vanguardrobotics-example.com,Enterprise,RegionalLine,NextDay-Air,Columbus-CMH,Dallas-DFW,"Dec 09, 2026",2026-12-13,3800.00,USD,240.00,279.6,Delivered
+ORD-2026-1023,Summit Precision Tools,receiving@summittools-example.com,Standard,DHL Express,Freight-5Day,Miami-MIA,Atlanta-ATL,2026/12/21,12/25/2026,2900.00,USD,225.00,166.9,Delivered
+ORD-2026-1024,Cascade Outdoor Gear,orders@cascadegear-example.com,Standard,FDX,Ground-3Day,Chicago-ORD,LosAngeles-LAX,2026-12-10,14-Dec-2026,"$3,200.00",USD,280.00,344.0,Delivered
+ORD-2026-1025,BluePeak Foods,warehouse@bluepeakfoods-example.com,Standard,UPS Supply Chain,Freight-5Day,Dallas-DFW,Newark-EWR,12/14/2026,2026-12-18T17:00:00Z,2700.00,USD,260.00,211.9,Delivered
+ORD-2026-1026,Beacon Lighting Corp,ops@beaconlighting-example.com,Standard,Regional Line,Ground-3Day,Atlanta-ATL,Seattle-SEA,16-Dec-2026,"Dec 20, 2026",2100.00,USD,215.00,319.9,Delivered
+ORD-2026-1027,Helios BioLabs,supplychain@heliosbio-example.com,Enterprise,FDX,2Day-Priority,LosAngeles-LAX,Columbus-CMH,2026-12-13T18:00:00Z,2026/12/16,"$4,600.00",USD,320.00,167.9,Cancelled
+ORD-2026-1028,Harborview Packaging,shipping@harborviewpack-example.com,Standard,RegionalLine,Ground-3Day,Newark-EWR,Miami-MIA,"Dec 16, 2026",2026-12-19,2500.00,USD,245.00,368.8,Cancelled
+ORD-2026-1029,Redwood Office Systems,logistics@redwoodoffice-example.com,Standard,ups,Freight-5Day,Seattle-SEA,Chicago-ORD,2026/12/12,12/15/2026,1950.00,USD,195.00,357.3,Cancelled
+ORD-2026-1030,Vanguard Robotics,ops@vanguardrobotics-example.com,Enterprise,DHL,NextDay-Air,Columbus-CMH,Dallas-DFW,2026-12-17,21-Dec-2026,"$4,400.00",USD,310.00,410.1,Delivered
+ORD-2026-1031,Northstar Electronics,freight@northstarelec-example.com,Enterprise,UPS Supply Chain,2Day-Priority,Miami-MIA,Atlanta-ATL,12/18/2026,2026-12-22T18:00:00Z,3600.00,USD,270.00,291.9,Delivered
+ORD-2026-1032,Crestline Automotive,dock@crestlineauto-example.com,Standard,Regional Line,Ground-3Day,Chicago-ORD,LosAngeles-LAX,15-Dec-2026,"Dec 19, 2026",5079.65,USD,183.51,69.8,Delivered
+ORD-2026-1033,BluePeak Foods,warehouse@bluepeakfoods-example.com,Standard,FDX,Freight-5Day,Dallas-DFW,Newark-EWR,2026-12-14T17:00:00Z,2026/12/18,"$5,731.90",USD,169.00,24.1,Delivered
+ORD-2026-1034,Redwood Office Systems,logistics@redwoodoffice-example.com,Standard,FedEx,Ground-3Day,Atlanta-ATL,Seattle-SEA,"Dec 22, 2026",2026-12-26,3483.39,USD,212.32,364.5,Delivered
+ORD-2026-1035,Beacon Lighting Corp,ops@beaconlighting-example.com,Standard,ups,Freight-5Day,LosAngeles-LAX,Columbus-CMH,2026/12/09,12/13/2026,2529.14,USD,211.57,88.0,Delivered
+ORD-2026-1036,Meridian MedTech,logistics@meridianmed-example.com,Enterprise,UPS,NextDay-Air,Newark-EWR,Miami-MIA,2026-12-08,11-Dec-2026,"$2,226.57",USD,316.97,396.4,Delivered
+ORD-2026-1037,Apex Industrial Supply,ap@apexindustrial-example.com,Enterprise,DHL Express,2Day-Priority,Seattle-SEA,Chicago-ORD,12/23/2026,2026-12-26T13:00:00Z,4374.64,USD,288.15,283.7,Delivered
+ORD-2026-1038,Helios BioLabs,supplychain@heliosbio-example.com,Enterprise,Regional Line,NextDay-Air,Columbus-CMH,Dallas-DFW,09-Dec-2026,"Dec 12, 2026",5355.50,USD,181.98,230.0,Delivered
+ORD-2026-1039,Vanguard Robotics,ops@vanguardrobotics-example.com,Enterprise,RGL,2Day-Priority,Miami-MIA,Atlanta-ATL,2026-12-16T13:00:00Z,2026/12/19,"$3,855.24",USD,339.46,314.6,Delivered
+ORD-2026-1040,Northstar Electronics,freight@northstarelec-example.com,Enterprise,FedEx,NextDay-Air,Chicago-ORD,LosAngeles-LAX,"Dec 10, 2026",2026-12-13,5616.72,USD,215.79,170.3,Delivered
+ORD-2026-1041,Summit Precision Tools,receiving@summittools-example.com,Standard,FedEx Freight,Freight-5Day,Dallas-DFW,Newark-EWR,2026/12/17,12/21/2026,4369.79,USD,225.96,360.8,Delivered
+ORD-2026-1042,Harborview Packaging,shipping@harborviewpack-example.com,Standard,UPS,Ground-3Day,Atlanta-ATL,Seattle-SEA,2026-12-07,11-Dec-2026,"$2,393.31",USD,295.05,376.3,Delivered
+ORD-2026-1043,Cascade Outdoor Gear,orders@cascadegear-example.com,Standard,UPS Supply Chain,Freight-5Day,LosAngeles-LAX,Columbus-CMH,12/20/2026,2026-12-24T18:00:00Z,1486.52,USD,309.76,404.3,Delivered
+ORD-2026-1044,Crestline Automotive,dock@crestlineauto-example.com,Standard,DHL,Ground-3Day,Newark-EWR,Miami-MIA,04-Dec-2026,"Dec 08, 2026",1994.32,USD,230.43,102.5,Delivered
+ORD-2026-1045,BluePeak Foods,warehouse@bluepeakfoods-example.com,Standard,RGL,Freight-5Day,Seattle-SEA,Chicago-ORD,2026-12-12T16:00:00Z,2026/12/16,"$4,104.12",USD,313.62,112.8,Delivered
+ORD-2026-1046,Redwood Office Systems,logistics@redwoodoffice-example.com,Standard,RegionalLine,Ground-3Day,Columbus-CMH,Dallas-DFW,"Dec 08, 2026",2026-12-12,3100.70,USD,287.08,110.3,Delivered
+ORD-2026-1047,Beacon Lighting Corp,ops@beaconlighting-example.com,Standard,FedEx Freight,Freight-5Day,Miami-MIA,Atlanta-ATL,2026/12/13,12/17/2026,3714.51,USD,275.50,286.3,Delivered
+ORD-2026-1048,Meridian MedTech,logistics@meridianmed-example.com,Enterprise,FDX,NextDay-Air,Chicago-ORD,LosAngeles-LAX,2026-12-08,11-Dec-2026,"$4,549.59",USD,198.73,194.3,Delivered
+ORD-2026-1049,Apex Industrial Supply,ap@apexindustrial-example.com,Enterprise,UPS Supply Chain,2Day-Priority,Dallas-DFW,Newark-EWR,12/05/2026,2026-12-08T17:00:00Z,5049.00,USD,342.91,322.0,Delivered
+ORD-2026-1050,Helios BioLabs,supplychain@heliosbio-example.com,Enterprise,ups,NextDay-Air,Atlanta-ATL,Seattle-SEA,07-Dec-2026,"Dec 10, 2026",4396.59,USD,202.14,69.3,Delivered
+ORD-2026-1051,Vanguard Robotics,ops@vanguardrobotics-example.com,Enterprise,DHL Express,2Day-Priority,LosAngeles-LAX,Columbus-CMH,2026-12-12T16:00:00Z,2026/12/15,"$2,882.09",USD,157.81,157.1,Delivered
+ORD-2026-1052,Northstar Electronics,freight@northstarelec-example.com,Enterprise,RegionalLine,NextDay-Air,Newark-EWR,Miami-MIA,"Dec 15, 2026",2026-12-18,2783.32,USD,244.08,250.6,Delivered
+ORD-2026-1053,Summit Precision Tools,receiving@summittools-example.com,Standard,Regional Line,Freight-5Day,Seattle-SEA,Chicago-ORD,2026/12/06,12/10/2026,2093.71,USD,283.41,370.9,Delivered
+ORD-2026-1054,Harborview Packaging,shipping@harborviewpack-example.com,Standard,FDX,Ground-3Day,Columbus-CMH,Dallas-DFW,2026-12-08,12-Dec-2026,"$5,068.54",USD,190.76,276.0,Delivered
+ORD-2026-1055,Cascade Outdoor Gear,orders@cascadegear-example.com,Standard,FedEx,Freight-5Day,Miami-MIA,Atlanta-ATL,12/04/2026,2026-12-08T17:00:00Z,2488.28,USD,290.00,333.1,Delivered
+ORD-2026-1056,Crestline Automotive,dock@crestlineauto-example.com,Standard,ups,Ground-3Day,Chicago-ORD,LosAngeles-LAX,20-Dec-2026,"Dec 24, 2026",4782.14,USD,276.41,256.8,Delivered
+ORD-2026-1057,BluePeak Foods,warehouse@bluepeakfoods-example.com,Standard,UPS,Freight-5Day,Dallas-DFW,Newark-EWR,2026-12-24T12:00:00Z,2026/12/28,"$5,614.45",USD,324.48,192.0,Delivered
+ORD-2026-1058,Redwood Office Systems,logistics@redwoodoffice-example.com,Standard,DHL,Ground-3Day,Atlanta-ATL,Seattle-SEA,"Dec 13, 2026",2026-12-17,5395.45,USD,214.61,183.0,Delivered
+ORD-2026-1059,Beacon Lighting Corp,ops@beaconlighting-example.com,Standard,Regional Line,Freight-5Day,LosAngeles-LAX,Columbus-CMH,2026/12/07,12/11/2026,4390.30,USD,161.86,345.6,Delivered
+ORD-2026-1060,Meridian MedTech,logistics@meridianmed-example.com,Enterprise,RGL,NextDay-Air,Newark-EWR,Miami-MIA,2026-12-22,25-Dec-2026,"$3,782.51",USD,313.22,226.5,Delivered
+ORD-2026-1061,Apex Industrial Supply,ap@apexindustrial-example.com,Enterprise,FedEx,2Day-Priority,Seattle-SEA,Chicago-ORD,12/18/2026,2026-12-21T17:00:00Z,5680.66,USD,178.55,261.4,Delivered
+ORD-2026-1062,Helios BioLabs,supplychain@heliosbio-example.com,Enterprise,FedEx Freight,NextDay-Air,Columbus-CMH,Dallas-DFW,05-Dec-2026,"Dec 08, 2026",4663.17,USD,276.67,44.5,Delivered
+ORD-2026-1063,Vanguard Robotics,ops@vanguardrobotics-example.com,Enterprise,UPS,2Day-Priority,Miami-MIA,Atlanta-ATL,2026-12-05T17:00:00Z,2026/12/08,"$2,689.90",USD,210.75,183.1,Delivered
+ORD-2026-1064,Northstar Electronics,freight@northstarelec-example.com,Enterprise,UPS Supply Chain,NextDay-Air,Chicago-ORD,LosAngeles-LAX,"Dec 23, 2026",2026-12-26,3771.12,USD,235.26,203.5,Delivered
+ORD-2026-1001,Meridian MedTech,logistics@meridianmed-example.com,Enterprise,RegionalLine,2Day-Priority,Dallas-DFW,Newark-EWR,12/08/2026,2026-12-10T16:00:00Z,9800.00,USD,420.00,304.8,Delivered
+ORD-2026-1011,BluePeak Foods,warehouse@bluepeakfoods-example.com,Standard,DHL Express,Freight-5Day,LosAngeles-LAX,Columbus-CMH,2026/12/17,12/20/2026,2200.00,USD,190.00,91.6,Delivered
+ORD-2026-1021,Apex Industrial Supply,ap@apexindustrial-example.com,Enterprise,UPS,2Day-Priority,Seattle-SEA,Chicago-ORD,2026-12-11T15:00:00Z,2026/12/15,"$4,900.00",USD,295.00,133.5,Delivered
+ORD-2026-9901,Meridian MedTech,logistics@meridianmed-example.com,Enterprise,,2Day-Priority,Chicago-ORD,Dallas-DFW,2026-12-18,2026-12-20,"$3,450.00",USD,240.00,68.5,Active
+ORD-2026-9902,Summit Precision Tools,receiving@summittools-example.com,Standard,UPS,Ground-3Day,Atlanta-ATL,Miami-MIA,2026-12-19,NOT-A-DATE,"2,180.00",USD,195.00,42.0,Active
+ORD-2026-9903,Cascade Outdoor Gear,orders@cascadegear-example.com,Standard,RGL,Freight-5Day,Seattle-SEA,LosAngeles-LAX,2026-12-20,2026-12-25,-450.00,USD,180.00,31.0,Active

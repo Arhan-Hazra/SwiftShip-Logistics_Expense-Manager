@@ -1,0 +1,22 @@
+[
+  {
+    "invoice_id": "INV-LIVE-7001",
+    "order_id": "ORD-LIVE-5002",
+    "carrier_code": "FDX",
+    "invoice_date": "2026-12-28",
+    "amount": "\u20ac485.00",
+    "currency": "EUR",
+    "charge_type": "Freight",
+    "notes": "Unapproved peak surcharge billed in EUR"
+  },
+  {
+    "invoice_id": "INV-LIVE-7002",
+    "order_id": "ORD-LIVE-GHOST",
+    "carrier_code": "RGL",
+    "invoice_date": "2026-12-29",
+    "amount": "$275.00",
+    "currency": "USD",
+    "charge_type": "Freight",
+    "notes": "Orphan invoice from live feed"
+  }
+]
